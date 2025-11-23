@@ -1,0 +1,61 @@
+import { Translations, Language } from './types';
+
+export const I18N: Record<Language, Translations> = {
+  zh: {
+    fitTitle: "二次拟合计算",
+    fitDesc: "输入数据点 (至少 3 组有效数据)",
+    xArrayTitle: "X 数值",
+    yArrayTitle: "Y 数值",
+    calcFitBtn: "计算拟合参数",
+    resultDefault: "拟合结果将显示在此处",
+    reverseTitle: "反向计算 Y 值",
+    reverseDesc: "粘贴拟合参数 (格式: COFA=...)",
+    xInputDesc: "输入 X 值 (逗号或空格分隔)",
+    predictYBtn: "预测 Y 值",
+    predictedDefault: "预测结果将显示在此处",
+    copySuccess: "已复制到剪贴板",
+    errorMinPoints: "至少需要 3 组有效数据进行拟合",
+    errorInvalidParams: "参数格式无效",
+    clearBtn: "清空",
+    chartTitle: "可视化图表",
+    copyHint: "点击复制结果"
+  },
+  en: {
+    fitTitle: "Quadratic Fitting",
+    fitDesc: "Enter data points (At least 3 pairs required)",
+    xArrayTitle: "X Values",
+    yArrayTitle: "Y Values",
+    calcFitBtn: "Calculate Fit",
+    resultDefault: "Fit results will appear here",
+    reverseTitle: "Reverse Y Calculation",
+    reverseDesc: "Paste fitting parameters (Format: COFA=...)",
+    xInputDesc: "Enter X values (comma or space separated)",
+    predictYBtn: "Calculate Y Values",
+    predictedDefault: "Predicted Y values will appear here",
+    copySuccess: "Copied to clipboard",
+    errorMinPoints: "Need at least 3 valid data pairs",
+    errorInvalidParams: "Invalid parameter format",
+    clearBtn: "Clear",
+    chartTitle: "Visualization",
+    copyHint: "Click to copy"
+  },
+  th: {
+    fitTitle: "การหาสมการกำลังสอง",
+    fitDesc: "กรอกข้อมูล (อย่างน้อย 3 คู่)",
+    xArrayTitle: "ค่าของ X",
+    yArrayTitle: "ค่าของ Y",
+    calcFitBtn: "คำนวณสมการ",
+    resultDefault: "ผลลัพธ์จะแสดงที่นี่",
+    reverseTitle: "คำนวณค่า Y กลับ",
+    reverseDesc: "วางพารามิเตอร์ (รูปแบบ: COFA=...)",
+    xInputDesc: "กรอกค่า X (คั่นด้วย , หรือ เว้นวรรค)",
+    predictYBtn: "คำนวณค่า Y",
+    predictedDefault: "ผลลัพธ์ Y จะแสดงที่นี่",
+    copySuccess: "คัดลอกเรียบร้อยแล้ว",
+    errorMinPoints: "ต้องมีข้อมูลอย่างน้อย 3 คู่",
+    errorInvalidParams: "รูปแบบพารามิเตอร์ไม่ถูกต้อง",
+    clearBtn: "ล้างค่า",
+    chartTitle: "กราฟแสดงผล",
+    copyHint: "คลิกเพื่อคัดลอก"
+  }
+};
